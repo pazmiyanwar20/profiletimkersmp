@@ -1,0 +1,137 @@
+/* RESET */
+*,html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0066ff;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 0; /* beri ruang atas & bawah */
+    min-height: 100vh;
+}
+
+/* WRAPPER */
+.detail-wrapper {
+    width: 95%; /* hampir penuh di layar */
+    max-width: 1200px; /* maksimal tetap rapi */
+    margin: auto;
+}
+
+/* CARD */
+.detail-card {
+    display: flex;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+    flex-wrap: wrap; /* supaya tetap responsive */
+}
+
+/* KIRI (FOTO) */
+.detail-left {
+    flex: 1 1 350px; /* minimal 350px, tapi bisa mengecil */
+    background: #e3f2fd;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+}
+
+.detail-left img {
+    width: 300px; /* lebih besar di desktop */
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 5px solid #1e88e5;
+}
+
+/* KANAN (DETAIL) */
+.detail-right {
+    flex: 2 1 500px; /* lebih luas untuk teks */
+    padding: 50px;
+}
+
+.detail-right h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.jabatan {
+    color: #1e88e5;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.detail-info p {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.deskripsi {
+    margin-top: 25px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* BUTTON */
+.btn-kembali {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #1e88e5;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-kembali:hover {
+    background: #1565c0;
+}
+
+/* RESPONSIVE (Tablet & HP) */
+@media (max-width: 1024px) {
+    .detail-left {
+        padding: 40px;
+    }
+    .detail-left img {
+        width: 250px;
+        height: 250px;
+    }
+    .detail-right {
+        padding: 40px;
+    }
+    .detail-right h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 768px) {
+    .detail-card {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .detail-left img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .detail-right {
+        padding: 25px;
+    }
+
+    .detail-right h2 {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .jabatan {
+        text-align: center;
+    }
+}
